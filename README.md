@@ -1,5 +1,5 @@
 # EventHub: Event Management & Registration Platform
-
+Live demo: https://event-platform-x7yb.onrender.com
 Organizations sign up, create events, build a public landing page without code, design a custom
 registration form, set free ticket categories with capacity, publish a readable public link
 (`/event/techfest-2027`), and manage participants from a dashboard. Participants register without an
